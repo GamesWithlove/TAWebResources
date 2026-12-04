@@ -1,0 +1,21 @@
+{
+	"appid": 1726530,
+	"items": [
+	{
+		"appid": "1726530",
+		"itemdefid": "209",
+		"type": "Armor Set",
+		"display_type": "",
+		"name": "Warmers",
+		"price": "1;VLV500",
+		"description": "Keeps you warm at night, part of a comunity vote.",
+		"name_color":  "808080",
+		"background_color":  "808080",
+		"icon_url": "https://gameswithlove.github.io/TAWebResources/SteamInventory/Armors/ID_209/Image.png",
+		"icon_url_large": "https://gameswithlove.github.io/TAWebResources/SteamInventory/Armors/ID_209/Image.png",
+		"tradable": true,
+		"marketable": true
+	}
+	
+	]
+}
