@@ -13,6 +13,7 @@
 		"background_color":  "808080",
 		"icon_url": "https://gameswithlove.github.io/TAWebResources/SteamInventory/Armors/ID_209/Image.png",
 		"icon_url_large": "https://gameswithlove.github.io/TAWebResources/SteamInventory/Armors/ID_209/Image.png",
+		"store_images": "https://gameswithlove.github.io/TAWebResources/SteamInventory/Armors/ID_209/Image1.png",
 		"tradable": true,
 		"marketable": true
 	}
