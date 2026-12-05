@@ -7,13 +7,13 @@
 		"type": "ArmorSet",
 		"display_type": "",
 		"name": "Warmers",
-		"price": "1;VLV500",
+		"price": "1;VLV800",
 		"description": "Keeps you warm at night, part of a comunity vote.",
 		"name_color":  "808080",
 		"background_color":  "808080",
 		"icon_url": "https://gameswithlove.github.io/TAWebResources/SteamInventory/Armors/ID_209/Image.png",
 		"icon_url_large": "https://gameswithlove.github.io/TAWebResources/SteamInventory/Armors/ID_209/Image.png",
-		"store_images": "https://gameswithlove.github.io/TAWebResources/SteamInventory/Armors/ID_209/Image1.png",
+		"store_images": "https://gameswithlove.github.io/TAWebResources/SteamInventory/Armors/ID_209/Image2.png;https://gameswithlove.github.io/TAWebResources/SteamInventory/Armors/ID_209/Image3.png;https://gameswithlove.github.io/TAWebResources/SteamInventory/Armors/ID_209/Image4.png;https://gameswithlove.github.io/TAWebResources/SteamInventory/Armors/ID_209/Image5.png",
 		"tradable": true,
 		"marketable": true
 	}
